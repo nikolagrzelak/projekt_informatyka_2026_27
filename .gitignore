@@ -1,0 +1,13 @@
+# Pliki powstające podczas kompilacji
+*.o
+*.exe
+
+# Biblioteki lokalne
+*.dll
+
+# Lokalna konfiguracja VS Code
+.vscode/
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
