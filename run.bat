@@ -1,5 +1,5 @@
-C:\testowezadaniainf\mingw64\bin\g++ -c main.cpp -I"C:\testowezadaniainf\SFML-3.0.2\include"
-C:\testowezadaniainf\mingw64\bin\g++ main.o -o sfml-app -L"C:\testowezadaniainf\SFML-3.0.2\lib" -lsfml-graphics -lsfml-window -lsfml-system
+C:\testowezadaniainf\mingw64\bin\g++ -c main.cpp Game.cpp GameState.cpp Menu.cpp -I"C:\testowezadaniainf\SFML-3.0.2\include"
+C:\testowezadaniainf\mingw64\bin\g++ main.o Game.o Menu.o GameState.o -o sfml-app -L"C:\testowezadaniainf\SFML-3.0.2\lib" -lsfml-graphics -lsfml-window -lsfml-system
 
 @REM  @echo off
 
